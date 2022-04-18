@@ -10,13 +10,28 @@ This way we can add or remove additional tables into consideration.
 
 ### Observation
 
-##### Consumer Expenditure by Age Groups
+Below observations were provided as an example. We discuss more categories and plots in .rmd file and in the shiny app created for this project. 
+
+#### Consumer Expenditure by Age Groups
+
+![](https://github.com/vydyula12/CS5610/blob/main/plots/byage-Entertainment.png?raw=true)
+
+Spending on Entertainment for most of the app groups changed in 2020. Except for the age group 35-44 years, we can observe all other groups have reduced their spending in this category.
 
 
-##### Consumer Expenditure by education level
+#### Consumer Expenditure by occupation
+
+![](https://github.com/vydyula12/CS5610/blob/main/plots/occupation-Food.png?raw=true)
 
 
-##### Consumer Expenditure by occupation
 
 
-##### Correlation Consumer Expenditure and income 
+#### Consumer Expenditure by education level
+![](https://github.com/vydyula12/CS5610/blob/main/plots/byeducation-Entertainment.png?raw=true)
+
+
+
+
+#### Correlation Consumer Expenditure and income 
+
+![](https://github.com/vydyula12/CS5610/blob/main/plots/CorrelationWithIncome.png?raw=true)
