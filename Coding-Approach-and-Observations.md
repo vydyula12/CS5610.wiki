@@ -23,15 +23,19 @@ Spending on Entertainment for most of the app groups changed in 2020. Except for
 
 ![](https://github.com/vydyula12/CS5610/blob/main/plots/occupation-Food.png?raw=true)
 
+Spending on food has significantly increased under the Manager and professionals category. Construction workers and mechanics and retired consumers have reduced their spending on Food. We can see a decrease in a few other categories as well. 
 
 
 
 #### Consumer Expenditure by education level
 ![](https://github.com/vydyula12/CS5610/blob/main/plots/byeducation-Entertainment.png?raw=true)
 
-
+Similar to age group data, we can spot a decline in spending on Entertainment. Consumers with Master's, professional and doctoral degree has reduced spending on Entertainment during 2020. We can spot more spending during 2019 for the same category.
 
 
 #### Correlation Consumer Expenditure and income 
 
 ![](https://github.com/vydyula12/CS5610/blob/main/plots/CorrelationWithIncome.png?raw=true)
+
+After evaluating or analyzing several different categories, this plot is to show the correlation between income and other categories we have selected for this project. 
+From the plot, income is strongly positively correlated with expenditure on education, Entertainment, personal insurance, and pensions. Income is strongly negatively correlated with expenditure on food, housing, and Healthcare. Transportation is negatively correlated.
